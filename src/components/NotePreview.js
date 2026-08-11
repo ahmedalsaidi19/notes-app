@@ -10,7 +10,9 @@ function NotePreview({ note, onDelete, onEdit })  {
 
   return (
     <div className="note-preview">
+      <h1>عنوان الملاحظة</h1>
       <h2>{note.title}</h2>
+      <h1>محتوا الملاحظة</h1>
       <p>{note.content}</p>
 
       <div className="preview-buttons">
